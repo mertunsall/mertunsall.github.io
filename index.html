@@ -1,0 +1,49 @@
+---
+layout: null
+---
+{% assign version = site.time | date: '%s' -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mert Ünsal</title>
+  <link rel="stylesheet" href="stylesheet.css?v={{ version }}">
+</head>
+<body>
+
+<main class="home">
+<header>
+  <img src="images/mert.jpg?v={{ version }}" width="930" height="1396" alt="Mert Ünsal">
+  <h1>Mert Ünsal</h1>
+  <p>I’m a research scientist at <a href="https://mistral.ai/">Mistral AI</a> in Palo Alto. Previously, I competed in physics olympiads and tried to solve maths using AI and formal approaches. Currently, I am doing fundamental research on large language models and pondering about alignment, geopolitics, economic history, (potentials of) abundance, and startups.</p>
+  <nav aria-label="CV and contact links">
+    <a href="Mert-Unsal-CV.pdf?v={{ version }}" type="application/pdf">CV</a>
+    <a href="mailto:mailmertunsal@gmail.com">Email</a>
+    <a href="https://github.com/mertunsall/">GitHub</a>
+    <a href="https://x.com/mertunsal2020">X</a>
+    <a href="https://www.linkedin.com/in/mertu2002/">LinkedIn</a>
+  </nav>
+</header>
+<section>
+  <h2>Some of my open source contributions:</h2>
+  <ul class="projects">
+    <li><a href="https://arxiv.org/abs/2504.11354">Kimina-Prover</a> — We set the state of the art back when we could barely solve miniF2F.</li>
+    <li><a href="https://github.com/browser-use/browser-use">Browser Use</a> — 120k+ GitHub stars. I learned that ease of use matters most for widespread consumer adoption.</li>
+    <li><a href="https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B">Leanstral 1.5</a> — We released a formal math model on the Pareto frontier a few months before OpenAI solved mathematics. I subsequently stopped working on formal math.</li>
+  </ul>
+</section>
+<section class="beliefs">
+  <h2>Some things I believe:</h2>
+  <ul>
+    <li>One of the biggest pleasures in life is the “modern <a href="https://theanarchistlibrary.org/library/fc-industrial-society-and-its-future#toc5">power process</a>” — the ability to acquire resources and push for realizing what I imagine for the world. The Bay Area is likely the best place to experience this right now.</li>
+    <li>I share a lot of <a href="https://gimran.org/">Gimran’s</a> and <a href="https://nat.org/">Nat’s</a> beliefs.</li>
+  </ul>
+</section>
+<nav class="more" aria-label="Writing and movies">
+  <a href="https://mertunsal.substack.com/">Essays on Substack</a>
+  <a href="movies.html?v={{ version }}">Movies I like</a>
+</nav>
+</main>
+</body>
+</html>
